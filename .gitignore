@@ -1,0 +1,6 @@
+.env
+journal.jsonl
+state.json
+STOP
+__pycache__/
+venv/
